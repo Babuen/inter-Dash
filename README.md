@@ -1,8 +1,8 @@
-# 🧑‍💻 Intern Portal - React Only
+# 🧑‍💻 Intern Portal 
 
 This is a simple full-stack intern dashboard built using **React only**, fulfilling the task requirements.
 
-## 🚀 Features
+##  Features
 
 - Dummy Login/Signup page (UI only)
 - Dashboard with:
@@ -16,7 +16,7 @@ This is a simple full-stack intern dashboard built using **React only**, fulfill
 ```
 intern-dashboard/
 ├── public/
-│   └── data.json          # Static dummy backend
+│   └── data.json        
 ├── src/
 │   ├── components/
 │   │   ├── Login.js
@@ -26,30 +26,9 @@ intern-dashboard/
 └── App.css
 ```
 
-## 🛠 Tech Used
+##  Tech Used
 
 - React (CRA)
 - Static JSON for backend
 - CSS styling
 
-## 🔧 Setup & Run Locally
-
-```bash
-git clone https://github.com/Babuen/intern-dashboard.git
-cd intern-dashboard
-npm install
-npm start
-```
-
-## 🌐 Deploy on Netlify (Free)
-
-1. Go to [https://netlify.com](https://netlify.com)
-2. Click "Add New Site" > "Import from Git"
-3. Select this repository
-4. Build Command: `npm run build`
-5. Publish Directory: `build`
-6. Hit Deploy! 🚀
-
----
-
-✅ Task-ready | 🧑‍💻 Created for Internship Round 1
