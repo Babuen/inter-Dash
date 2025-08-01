@@ -1,0 +1,36 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  padding: 20px;
+}
+
+.login-container, .dashboard {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+form input {
+  display: block;
+  margin-bottom: 10px;
+  padding: 8px;
+  width: 100%;
+}
+
+form button {
+  padding: 10px;
+  background: #6200ea;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+.rewards ul {
+  list-style: none;
+  padding: 0;
+}
+
+.rewards li {
+  padding: 5px 0;
+}
